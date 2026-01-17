@@ -1,0 +1,3 @@
+start of b txt
+#include "c.txt"
+end of b txt

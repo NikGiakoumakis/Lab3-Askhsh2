@@ -1,0 +1,3 @@
+start of a txt
+#include "b.txt"
+end of a txt
